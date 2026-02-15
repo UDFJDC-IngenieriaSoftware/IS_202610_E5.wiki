@@ -23,6 +23,17 @@ Las decisiones se tomarán por consenso. En caso de desacuerdo, se someterá a v
 ### **6. Uso de Herramientas Colaborativas**
 Todo el trabajo debe realizarse en la nube (Click Up,Notion, OneDrive, Github). No se permiten versiones locales guardadas solo en una computadora personal; esto garantiza que todos tengan acceso a la última versión del proyecto en tiempo real.
 
+
+### Integrantes del Equipo
+
+Apellido | Nombre | Usuario Udistrital | Usuario GitHub
+-- | -- | -- | --
+Vargas Rivera | Edwar Santiago | esvargasr@udistrital.edu.co | Edwar421
+Acosta Molina | Juan Diego | jdacostam@udistrital.edu.co | jdacostam
+Castañeda Alvarado | Jhon Javier | jjcastanedaa@udistrital.edu.co | JhonCast100
+
+
+
 Una versión en pdf de la información contenida en esta entrada de la wiki puede ser consultada en:
 
 [Lanzamiento Proyecto.pdf](https://github.com/user-attachments/files/25319857/Lanzamiento.Proyecto.pdf)
