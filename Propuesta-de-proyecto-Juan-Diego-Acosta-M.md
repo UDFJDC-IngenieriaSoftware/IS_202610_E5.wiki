@@ -1,1 +1,2 @@
-[Propuesta Plataforma de camisetas (Juan Diego Acosta M).pdf](https://github.com/user-attachments/files/25319652/Propuesta.Plataforma.de.camisetas.Juan.Diego.Acosta.M.pdf)
+
+[Propuesta Plataforma Camisetas (Juan Diego Acosta M).pdf](https://github.com/user-attachments/files/25319671/Propuesta.Plataforma.Camisetas.Juan.Diego.Acosta.M.pdf)
