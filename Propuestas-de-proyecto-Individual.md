@@ -3,6 +3,7 @@
 
 
 ## Propuesta de Edwar Santiago Vargas:
+[Propuesta Plataforma Reservas Espacios SIGRA.Edwar.Vargas.pdf](https://github.com/user-attachments/files/25319677/SIGRA.Edwar.Vargas.pdf)
 
 
 ## Propuesta de Jhon Javier Castañeda:
