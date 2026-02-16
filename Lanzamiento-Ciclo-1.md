@@ -29,7 +29,7 @@ Todo el trabajo debe realizarse en la nube (Click Up,Notion, OneDrive, Github). 
 Apellido | Nombre | Usuario Udistrital | Usuario GitHub
 -- | -- | -- | --
 Vargas Rivera | Edwar Santiago | esvargasr@udistrital.edu.co | Edwar421
-Acosta Molina | Juan Diego | jdacostam@udistrital.edu.co | jdacostam
+Acosta Molina | Juan Diego (líder)| jdacostam@udistrital.edu.co | jdacostam
 Castañeda Alvarado | Jhon Javier | jjcastanedaa@udistrital.edu.co | JhonCast100
 
 
