@@ -9,4 +9,5 @@
 <img width="1517" height="753" alt="modelo individual" src="https://github.com/user-attachments/assets/29780e91-899e-49f0-b7dd-7928de7976a8" />
 
 # Modelo Consolidado: 
-<img width="1601" height="859" alt="model" src="https://github.com/user-attachments/assets/4c8fe5bc-1fcf-4e0c-a382-34fe85fa3561" />
+<img width="654" height="351" alt="image" src="https://github.com/user-attachments/assets/5307fd56-7bef-47d9-931a-26d91e30b60b" />
+
